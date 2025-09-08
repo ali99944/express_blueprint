@@ -1,0 +1,8 @@
+model Manager {
+  id        Int @id @default(autoincrement())
+  name      String
+  username     String   @unique
+  password String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
